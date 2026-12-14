@@ -1,0 +1,8 @@
+{
+  "default_quality": "720p",
+  "default_format": "mp4",
+  "download_path": "Downloads",
+  "max_threads": 2,
+  "auto_open_folder": true,
+  "show_info_before_dl": true
+}
